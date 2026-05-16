@@ -1,0 +1,32 @@
+# Интервал между очистками
+interval: "5m"
+
+# Тайминги уведомлений перед очисткой
+warnings:
+  - "1m"
+  - "30s"
+  - "10s"
+
+# Максимальное количество предметов, сохраняемых за одну очистку (кратное 9 удобно для GUI)
+# 540 предметов = 10 страниц по 54 слота (с учетом навигации чуть меньше)
+max-items-per-backup: 540
+
+# Миры, в которых очистка НЕ должна работать
+ignored-worlds:
+  - "example_world_to_ignore"
+
+# Сообщения (MiniMessage формат)
+messages:
+  prefix: "<gray>[<red>Очистка</red>]</gray> "
+  warning: "<yellow>Все предметы на земле будут удалены через <white><time></white>!</yellow>"
+  cleared: "<green>Очистка завершена! Удалено предметов: <white><count></white>.</green>"
+  no-permission: "<red>У вас нет прав на использование этой команды!</red>"
+  reloaded: "<green>Конфигурация перезагружена!</green>"
+  usage: "<red>Использование: /trash <restore|dump|forceclear> [индекс]</red>"
+  backup-not-found: "<red>Бэкап с таким индексом не найден!</red>"
+  dumped: "<green>Предметы из бэкапа #<index> были выброшены вам под ноги.</green>"
+  force-cleared: "<yellow>Принудительная очистка запущена администратором!</yellow>"
+  gui-title: "<dark_gray>Бэкап #<index> | Стр. <page></dark_gray>"
+  gui-page-info: "<yellow>Страница <current> из <total></yellow>"
+  gui-next: "<green>Вперед</green>"
+  gui-back: "<green>Назад</green>"
